@@ -1,4 +1,4 @@
-## The simplest types
+## The simplest object types
 Object-like type (they have methods but they're immutable):
 * Number (Object-like type)
 * String (Object-like type)
@@ -8,11 +8,10 @@ Object-like type (they have methods but they're immutable):
 
 All other values are Objects.
 
-# Objects {}
-## Definition:
+## Object
 - It's a container of properties `name: value`.
-- Mutable keyed collections.
-- Class-free.
+- It's Mutable keyed collections.
+- Class-free. (?)
 - Can contain other objects.
 - Arrays, functions, regexp are also objects.
 - They are **passed around by reference**.
