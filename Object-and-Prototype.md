@@ -1,5 +1,3 @@
-# Javascript
-
 ## The simplest types
 Object-like type (they have methods but they're immutable):
 * Number (Object-like type)
