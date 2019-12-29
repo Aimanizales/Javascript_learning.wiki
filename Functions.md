@@ -1,5 +1,6 @@
-- The fundamental modular unit of JS.
-- A set of **[statements](https://en.wikipedia.org/wiki/Statement_(computer_science))**.
+## What is a function?
+- It's the fundamental modular unit of JS.
+- It's a set of **[statements](https://en.wikipedia.org/wiki/Statement_(computer_science))**.
 
 ### Function Objects:
 - **Functions are objects that can be invoked**.
@@ -46,3 +47,31 @@ var obj = {
   }
 }
 ```
+
+## Invocation
+- The **invocation operator is a parenthesis `()` that follow any expression that produces a function value**.
+- When a function is invoked...:
+1. ...JS suspends the execution of the current function.
+2. ...JS passes control and parameters to the invoked one.
+3. ...the current function receives two additional parameters:
+   - `arguments` (it's not an array really; It has length property but it lacks all of the Array methods).
+   - `this` (determined by the invocation pattern).
+
+### Invocations patterns
+There are four and differ how `this` is initialized: 
+- method
+- function
+- constructor
+- apply
+
+Here's a simple footnote,[^1] and here's a longer one.[^bignote]
+
+[^1]: This is the first footnote.
+
+[^bignote]: Here's one with multiple paragraphs and code.
+
+    Indent paragraphs to include them in the footnote.
+
+    `{ my code }`
+
+    Add as many paragraphs as you like.
