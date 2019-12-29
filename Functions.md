@@ -19,11 +19,13 @@ myF.prototype.constructor // the function itself
 ```
 
 ### Function literal
-Has four parts: `function` + name + `(params)` + statements inside {}. eg:
+Has four parts:
 ```js
-function anyName () {  // name can be optional. if no name is given, it's an anonymous function
-  // Each param will be defined as a variable function
-}
+// function + name [optional] + (zero or more params)
+// If no name is given, function is anonymous
+function anyName (param_1, param_2, ... param_n) {
+  // Each param will be defined as a variable function:
+} // 
 ```
 > No initialized with undefined (no hoisted ?)
 > Specify ES6 arrow function
