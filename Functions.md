@@ -59,19 +59,10 @@ var obj = {
 
 ### Invocations patterns
 There are four and differ how `this` is initialized: 
-- method
-- function
-- constructor
-- apply
 
-Here's a simple footnote,[^1] and here's a longer one.[^bignote]
-
-[^1]: This is the first footnote.
-
-[^bignote]: Here's one with multiple paragraphs and code.
-
-    Indent paragraphs to include them in the footnote.
-
-    `{ my code }`
-
-    Add as many paragraphs as you like.
+|Method type:|Scope of `this`|Notes|
+|-|-|-|
+|**method** |Same object ||
+|**function**|window/global|Workaround needed to fix `this` issue in functions inside methods (p. 29)|
+|**constructor**||Constructors: Functions invoked with `new` prefix (p. 29). Try to avoid this method (?)|
+|**apply**|set in first parameter: `apply(thisValueChosen, [array of parameters])`|[MDN apply](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)|
