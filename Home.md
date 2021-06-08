@@ -1,5 +1,12 @@
-# Welcome to the VanillaJS wiki!
+# Welcome to my Javascript wiki!
 
-This is a collection of JS notes of the book _Javascript, The Good Parts_ by Douglas Crockford.
+This is a collection of JS notes from Douglas Crockford's _"Javascript, The Good Parts"_.
 
-_Currently I'm migrating my own documentation from Google Drive..._
+Currently I'm migrating my notes here...
+
+
+## 1. Fundamentals
+### 1.1 Variables
+- [x] var-let-const
+- [x] scope.
+- [] hoisting.
