@@ -9,4 +9,4 @@ Currently I'm migrating my notes here...
 ### 1.1 Variables
 - [x] var-let-const
 - [x] scope.
-- [] hoisting.
+- [ ] hoisting.
