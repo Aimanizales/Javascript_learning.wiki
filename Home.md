@@ -5,7 +5,7 @@ Currently I'm migrating my notes here...
 ## 1. Fundamentals
 
 ### 1.1 Variables
-- [x] [Declarations (var, let, const)](1.1.Declarations.md)
+- [x] [Declarations (var, let, const)](https://github.com/Aimanizales/Javascript_learning/wiki/1.1.Declarations)
 - [x] Scope (Global, Function, Block)
 - [ ] Hoisting
 
