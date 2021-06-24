@@ -80,7 +80,7 @@ Currently I'm migrating my notes here...
 
 
 ### 3. Web APIs
-- [ ] DOM
+- [ ] DOM *(page created)*
 - [ ] XHR & Fetch
 - [ ] Storage
 - [ ] Video and Audio
