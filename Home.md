@@ -1,9 +1,7 @@
 # Welcome to my Javascript wiki!
-
-Currently I'm migrating my notes here...
+Migrating notes here...
 
 ## 1. Fundamentals
-
 ### 1.1 Variables
 - [x] [Declarations (var, let, const)](https://github.com/Aimanizales/Javascript_learning/wiki/1.1.Declarations)
 - [x] Scope (Global, Function, Block)
@@ -26,11 +24,9 @@ Currently I'm migrating my notes here...
 - [ ] Explicit
 - [ ] Implicit
 
-
 ### 1.5 Loops
 - [x] while, do...while, for, break/continue, for...in
 - [ ] for...of
-
 
 ### 1.6 Control Flow
 - [x] if...else, switch
@@ -48,9 +44,8 @@ Currently I'm migrating my notes here...
 - [ ] Arrow functions
 - [x] Calling
 - [x] Parameters and Arguments
-
+---
 ## 2. Advanced
- 
 - [ ] Advanced scope
 - [ ] Closure
 - [ ] Currying
@@ -77,19 +72,18 @@ Currently I'm migrating my notes here...
   - [ ] ESM
   - [ ] Import/Export
   - [ ] Default and Named Exports
-
-
+---
 ### 3. Web APIs
 - [ ] DOM *(page created)*
 - [ ] XHR & Fetch
 - [ ] Storage
 - [ ] Video and Audio
 - [ ] Drawing Graphics
-
-### 4. Tooling & Misc
+---
+### 4. Tooling & Miscelaneous
 - [ ] Linters (eslint)
 - [ ] Code Formatters (prettier)
 - [ ] Bundlers (Webpack, Rollup, Parcel)
 - [ ] TypeScript
 - [ ] Next Steps (?)
-
+- [ ] Performance
